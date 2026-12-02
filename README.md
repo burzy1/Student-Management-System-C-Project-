@@ -54,3 +54,10 @@ Not an interactive CRUD menu; no disk persistence. The bubble sort assumes a non
 ## License
 
 No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
+
+<!-- verified-visuals -->
+## Application preview
+
+![Application preview](docs/execution.png)
+
+Actual execution output rendered as a terminal-style image. See [raw output](docs/run-output.txt) for the full transcript.

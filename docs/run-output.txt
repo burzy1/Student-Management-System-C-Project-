@@ -1,0 +1,41 @@
+All Students:
+ID: 3
+Name: Alice
+Marks: 85
+------------------
+ID: 1
+Name: Bob
+Marks: 90
+------------------
+ID: 2
+Name: Charlie
+Marks: 78
+------------------
+Sorting Students by ID...
+All Students after sorting:
+ID: 1
+Name: Bob
+Marks: 90
+------------------
+ID: 2
+Name: Charlie
+Marks: 78
+------------------
+ID: 3
+Name: Alice
+Marks: 85
+------------------
+Student found with ID 2:
+ID: 2
+Name: Charlie
+Marks: 78
+Student with ID 1 deleted.
+All Students after deletion:
+ID: 2
+Name: Charlie
+Marks: 78
+------------------
+ID: 3
+Name: Alice
+Marks: 85
+------------------
