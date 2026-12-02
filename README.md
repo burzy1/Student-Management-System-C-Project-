@@ -1,13 +1,56 @@
-Detailed Features
+# Student Management System (C++)
 
-Store student ID, Name, and Marks.
+In-memory student record and algorithm demonstration.
 
-Add new students dynamically.
+![Language](https://img.shields.io/badge/Project-C%2B%2B-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
 
-Search students by ID.
+## Features
 
-Delete students by ID.
+- Add records.
+- display records.
+- linear search by ID.
+- deletion by ID.
+- bubble sort by ID..
 
-Sort students by ID using Bubble Sort.
+## Architecture
 
-Display all students with formatted output.
+```mermaid
+flowchart TD
+    Main[Fixed example] --> Vector[Student vector] --> Sort[Bubble sort] --> Search[Search by ID] --> Delete[Delete by ID]
+```
+
+`8.cpp` defines Student and vector-based helper functions. main runs a fixed example with three students, then sorts, searches and deletes.
+
+## Getting started
+
+Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
+
+```powershell
+git clone https://github.com/burhanahmad878/Student-Management-System-C-Project-.git
+cd Student-Management-System-C-Project-
+g++ -std=c++17 8.cpp -o students.exe
+.\students.exe
+```
+
+
+## Verification
+
+**Source snapshot result:** Compiled with GCC in C++17 mode.
+
+To reproduce the relevant check (run from the appropriate source directory):
+
+```text
+g++ -std=c++17 8.cpp -o students.exe
+```
+
+## Limitations and future improvements
+
+Not an interactive CRUD menu; no disk persistence. The bubble sort assumes a nonempty vector (review unsigned size subtraction).
+
+## Author
+
+[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+
+## License
+
+No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
