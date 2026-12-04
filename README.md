@@ -71,3 +71,11 @@ Statistics are refreshed weekly using GitHub repository data and default-branch 
 
 [View repository activity](https://github.com/burzy1/Student-Management-System-C-Project-/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/Student-Management-System-C-Project-/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
+
+<!-- engineering-quality:begin -->
+## Engineering Quality
+
+[![Engineering Quality](https://github.com/burzy1/Student-Management-System-C-Project-/actions/workflows/engineering-quality.yml/badge.svg?branch=main)](https://github.com/burzy1/Student-Management-System-C-Project-/actions/workflows/engineering-quality.yml)
+
+GCC C++17 compilation with compiler warnings. Warnings are not treated as errors. Runtime behavior and memory safety are not certified. See [quality checks and limitations](docs/QUALITY.md). A green badge indicates the required CI checks passed, not production readiness.
+<!-- engineering-quality:end -->
